@@ -64,7 +64,7 @@ print("Decrypted Message:", decrypted)
 
 OUTPUT
 
-<img width="1502" height="697" alt="Screenshot 2026-12-04 085311" src="https://github.com/user-attachments/assets/7085bf97-9ea1-48ab-acd3-07113b45dba2" />
+<img width="826" height="430" alt="Screenshot 2026-12-04 183334" src="https://github.com/user-attachments/assets/ac7708d0-281f-4dfc-8a80-607c9cb35e7c" />
 
 
 RESULT
